@@ -71,6 +71,7 @@ Tools that decide whether vulnerable code is reachable and that open, test or ro
 Tools that check what coding agents install and which MCP servers and skills they run.
 
 - [Osty Agent Skills](https://github.com/osty-dev/agent-skills) & [Remote MCP](https://mcp.osty.dev/mcp) - `osty-security` Agent Skill and a free, read-only MCP server that let coding agents check package verdicts, distro backports and upgrade compatibility before installing ([server card](https://mcp.osty.dev/server-card)). `Apache-2.0 skill, free MCP service`
+- [slopsquat-guard](https://github.com/osty-dev/slopsquat-guard) - Zero-dependency Go CLI that catches hallucinated (slopsquatted) and typosquatted npm and PyPI packages via live registry checks and local heuristics, with JSON and SARIF output. `Apache-2.0`
 - [Snyk Agent Scan](https://github.com/snyk/agent-scan) - Security scanner for AI agents, MCP servers and agent skills, formerly Invariant Labs MCP-Scan. `Apache-2.0`
 - [Socket MCP](https://github.com/SocketDev/socket-mcp) - MCP server that lets AI assistants look up Socket dependency scores and risk data for packages. `MIT`
 
@@ -94,6 +95,7 @@ Public datasets, scoring frameworks and models for measuring supply-chain defenc
 - [OpenSSF Scorecard](https://github.com/ossf/scorecard) - Automated security health checks for open-source repositories, each scored from 0 to 10. `Apache-2.0`
 - [Osty Supply-Chain Benchmark & TLA+ Models](https://github.com/osty-dev/supply-chain-benchmark) - Open dataset of 15 adversarial supply-chain scenarios plus 9 TLA+ rollout safety models checked against 78 TLC mutants. `Apache-2.0 / CC-BY-4.0`
 - [OWASP SCVS](https://scvs.owasp.org) - Software Component Verification Standard: a community framework of controls for software supply-chain assurance. `Specification`
+- [sca-scanner-benchmark](https://github.com/osty-dev/sca-scanner-benchmark) - Reproducible benchmark comparing Trivy, Grype, OSV-Scanner, npm audit and Osty across Debian, Ubuntu, Alpine and inert npm install-hook fixtures with raw outputs. `Apache-2.0`
 
 ## Labels
 
