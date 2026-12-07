@@ -62,7 +62,7 @@ Tools that decide whether vulnerable code is reachable and that open, test or ro
 - [Endor Labs](https://www.endorlabs.com) - Software composition analysis platform with function-level reachability analysis for prioritising vulnerable dependencies. `Commercial`
 - [govulncheck](https://pkg.go.dev/golang.org/x/vuln/cmd/govulncheck) - Go team tool that reports known vulnerabilities in Go modules and binaries, using call-graph analysis to show only vulnerable functions that the code calls. `BSD-3-Clause`
 - [OpenRewrite](https://github.com/openrewrite/rewrite) - Automated refactoring engine with recipes for framework migrations and dependency upgrades. `Apache-2.0`
-- [Osty See & Ship](https://osty.dev/see) - See maps deployed services to their source, build lineage, distro advisories and compiler call-graph reachability; [Ship](https://osty.dev/ship) rolls out policy-gated fixes across a fleet with canary gates and a kill switch. `Commercial`
+- [Osty Trace & Ship](https://osty.dev/trace) - Trace maps deployed services to their source, build lineage, distro advisories and compiler call-graph reachability; [Ship](https://osty.dev/ship) rolls out policy-gated fixes across a fleet with canary gates and a kill switch. `Commercial`
 - [Renovate](https://github.com/renovatebot/renovate) - Cross-platform dependency update automation from Mend.io for many package managers and platforms. `AGPL-3.0`
 - [Snyk](https://snyk.io) - Developer security platform for open-source dependencies, first-party code, containers and infrastructure as code. `Commercial, free tier`
 
