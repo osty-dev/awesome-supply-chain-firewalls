@@ -59,6 +59,7 @@ Scanners that match installed packages against advisories, and the distro data a
 Tools that decide whether vulnerable code is reachable and that open, test or roll out the upgrades that fix it.
 
 - [Dependabot](https://github.com/dependabot/dependabot-core) - GitHub's automated version and security update pull requests; `dependabot-core` holds the update logic. `MIT core`
+- [Dependency Radar](https://github.com/phil-on1407/dependency-radar) - Local-first scanner that traces each vulnerable dependency copy back to the direct dependency you control, with a desktop app, CLI and editor extension. `Apache-2.0`
 - [Endor Labs](https://www.endorlabs.com) - Software composition analysis platform with function-level reachability analysis for prioritising vulnerable dependencies. `Commercial`
 - [govulncheck](https://pkg.go.dev/golang.org/x/vuln/cmd/govulncheck) - Go team tool that reports known vulnerabilities in Go modules and binaries, using call-graph analysis to show only vulnerable functions that the code calls. `BSD-3-Clause`
 - [OpenRewrite](https://github.com/openrewrite/rewrite) - Automated refactoring engine with recipes for framework migrations and dependency upgrades. `Apache-2.0`
