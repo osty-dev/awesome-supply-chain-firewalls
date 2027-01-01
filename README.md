@@ -23,6 +23,7 @@ Tools that inspect a package release for malicious behaviour before it is instal
 
 - [Aikido Safe Chain](https://github.com/AikidoSec/safe-chain) - Wrapper for npm, yarn, pnpm, npx, pnpx, pip, uv and poetry that checks packages against Aikido's malware feed before they install. `AGPL-3.0 or commercial`
 - [GuardDog](https://github.com/DataDog/guarddog) - Datadog CLI that identifies malicious PyPI and npm packages using source-code and package-metadata heuristics. `Apache-2.0`
+- [Molosk](https://molosk.com) - Dependency reputation score (0-100) with a 3D dependency map, a local scanner with 84 rules for suspicious code, a GitHub PR check and MCP integration. `Commercial, free tier`
 - [OpenSSF Package Analysis](https://github.com/ossf/package-analysis) - Runs newly published open-source packages in a sandbox and records their file, network and command activity to surface malicious releases. `Apache-2.0`
 - [Osty](https://osty.dev) - Pre-install supply-chain firewall that detonates new package releases in honey-secret Firecracker sandboxes before CI or coding agents install them, enforced through the [`osty` CLI](https://github.com/osty-dev/osty), an admission webhook or a registry proxy. `Commercial, Apache-2.0 CLI`
 - [Phylum](https://github.com/phylum-dev/cli) - Package risk analysis CLI for detecting malicious and high-risk open-source packages; Phylum is now part of Veracode and phylum.io redirects to Veracode. `GPL-3.0 CLI, commercial service`
